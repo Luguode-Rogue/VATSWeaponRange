@@ -1,0 +1,19 @@
+{
+  "modName": "VATSWeaponRange",
+  "displayName": "VATS 动态锁敌距离",
+  "minMcmVersion": 2,
+  "pages": [
+    {
+      "pageDisplayName": "索敌设置",
+      "content": [
+        {
+          "id": "bUseOriginalMinimum:Main",
+          "type": "switcher",
+          "text": "短射程武器使用原版索敌距离",
+          "help": "默认关闭，索敌距离等于武器射程。开启后，射程较短的武器使用当前游戏的 VATS 原有索敌距离，射程较长的武器仍使用自身射程。下次索敌时生效。",
+          "valueOptions": { "sourceType": "ModSettingBool" }
+        }
+      ]
+    }
+  ]
+}
